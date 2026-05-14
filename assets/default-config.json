@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      { "id": "m1", "type": "model", "color": "cyan", "bold": true },
+      { "id": "s1", "type": "separator", "character": " | " },
+      { "id": "su", "type": "session-usage", "color": "yellow" },
+      { "id": "s1b", "type": "separator", "character": " · " },
+      { "id": "bt", "type": "block-timer", "color": "brightWhite" },
+      { "id": "s1c", "type": "separator", "character": " | " },
+      { "id": "wu", "type": "weekly-usage", "color": "magenta" },
+      { "id": "s1d", "type": "separator", "character": " · " },
+      { "id": "wr", "type": "weekly-reset-timer", "color": "brightWhite" }
+    ],
+    [
+      { "id": "te", "type": "thinking-effort", "color": "brightCyan", "bold": true },
+      { "id": "s3a", "type": "separator", "character": " | " },
+      { "id": "cb", "type": "context-bar", "color": "green" },
+      { "id": "s4", "type": "separator", "character": " | " },
+      { "id": "sc", "type": "session-clock", "color": "brightWhite" }
+    ],
+    [
+      { "id": "ti", "type": "tokens-total", "color": "white", "bold": true },
+      { "id": "s6", "type": "separator", "character": "   " },
+      { "id": "tin", "type": "tokens-input", "color": "blue" },
+      { "id": "s7", "type": "separator", "character": "  " },
+      { "id": "tout", "type": "tokens-output", "color": "green" },
+      { "id": "s8", "type": "separator", "character": "  " },
+      { "id": "tc", "type": "tokens-cached", "color": "yellow" },
+      { "id": "s9", "type": "separator", "character": "   | " },
+      { "id": "cost", "type": "session-cost", "color": "brightGreen", "bold": true }
+    ]
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "inheritSeparatorColors": false,
+  "globalBold": false,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [""],
+    "separatorInvertBackground": [false],
+    "startCaps": [],
+    "endCaps": [],
+    "autoAlign": false,
+    "continueThemeAcrossLines": false
+  }
+}

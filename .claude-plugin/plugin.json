@@ -1,0 +1,10 @@
+{
+  "name": "cc-statusline",
+  "description": "One-button toggle for a rich multi-line Claude Code statusline (model · thinking · 5h/weekly usage · context bar · token cost), powered by ccstatusline.",
+  "version": "0.1.0",
+  "author": {
+    "name": "rejlander"
+  },
+  "homepage": "https://github.com/rejlander/cc-statusline-plugin",
+  "keywords": ["statusline", "ccstatusline", "ui"]
+}
